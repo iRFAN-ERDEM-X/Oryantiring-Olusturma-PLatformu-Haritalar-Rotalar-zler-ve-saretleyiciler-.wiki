@@ -21,6 +21,6 @@ Vektörleri web haritalarında görüntülemek için yaygın olarak kullanılan 
 
 ## geojson.io MAP ile Koordinatların Belirlenmesi
 
-
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot_6.png?raw=true)
 
 
