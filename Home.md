@@ -19,6 +19,10 @@ Folium, Google Colab ve Kaggle çekirdeklerinde yüklü olarak gelir. Ancak, sis
 
 Vektörleri web haritalarında görüntülemek için yaygın olarak kullanılan bir veri formatıdır. JavaScript'ten sözdizimi kullanarak veri yapılarını ifade etmek için basit ve minimalist bir format olan JavaScript nesne notasyonuna dayanır. GeoJSON'da bir vektör özelliği ve nitelikleri bir JavaScript nesnesi olarak temsil edilir ve geometri ve alanların kolayca ayrıştırılmasına olanak tanır.
 
+## geojson.io MAP ile Koordinatların Belirlenmesi
+
+![](D:\Doktora Tüm Dersler\İkinci Dönem Dersleri\Navigasyon Algoritmaları ve Hesaplamaları\Final Soru Cevap)
+
 
 
 
