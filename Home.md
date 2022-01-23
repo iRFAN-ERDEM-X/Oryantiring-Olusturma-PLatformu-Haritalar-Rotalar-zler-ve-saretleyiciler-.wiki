@@ -21,8 +21,6 @@ Vektörleri web haritalarında görüntülemek için yaygın olarak kullanılan 
 
 ## geojson.io MAP ile Koordinatların Belirlenmesi
 
-![](D:\Doktora Tüm Dersler\İkinci Dönem Dersleri\Navigasyon Algoritmaları ve Hesaplamaları\Final Soru Cevap)
-
 
 
 
