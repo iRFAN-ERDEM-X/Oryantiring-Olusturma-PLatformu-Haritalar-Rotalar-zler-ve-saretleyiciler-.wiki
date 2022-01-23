@@ -13,6 +13,8 @@ Folium, Google Colab ve Kaggle çekirdeklerinde yüklü olarak gelir. Ancak, sis
 
 * pip install folium
 
+
+
 **GeoJSON**
 
 Vektörleri web haritalarında görüntülemek için yaygın olarak kullanılan bir veri formatıdır. JavaScript'ten sözdizimi kullanarak veri yapılarını ifade etmek için basit ve minimalist bir format olan JavaScript nesne notasyonuna dayanır. GeoJSON'da bir vektör özelliği ve nitelikleri bir JavaScript nesnesi olarak temsil edilir ve geometri ve alanların kolayca ayrıştırılmasına olanak tanır.
