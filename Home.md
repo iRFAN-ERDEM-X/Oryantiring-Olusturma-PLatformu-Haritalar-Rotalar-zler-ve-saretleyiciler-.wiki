@@ -11,7 +11,7 @@ Leaflet.js'nin gücüne ve Python'un sadeliğine sahiptir, bu da onu haritaları
 Makinemize Folium Kurulumu
 Folium, Google Colab ve Kaggle çekirdeklerinde yüklü olarak gelir. Ancak, sisteminizde varsayılan olarak Folium kurulu değilse, aşağıdaki komutu kullanarak kurabilirsiniz:
 
-pip install folium* 
+* pip install folium
 
 
 
