@@ -1,3 +1,5 @@
+# wiki Kısmı Son Hali Değildir Gerekli Yüklemeler 24.01.2022 Devam Etmektedir...
+
 # Oryantiring Oluşturma PLatformu (Haritalar, Rotalar, İzler ve İşaretleyiciler)
 
 **FOLYUM**
