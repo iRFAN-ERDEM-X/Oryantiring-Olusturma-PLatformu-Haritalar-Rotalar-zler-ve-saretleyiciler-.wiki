@@ -1,4 +1,4 @@
-# wiki Kısmı Son Hali Değildir Gerekli Yüklemeler 24.01.2022 Devam Etmektedir...
+# Navigasyon Hesaplamaları ve Algoritmaları
 
 # Oryantiring Oluşturma PLatformu (Haritalar, Rotalar, İzler ve İşaretleyiciler)
 
