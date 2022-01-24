@@ -38,7 +38,9 @@ geojson harita uygulaması ile istenilen rota harita üzerinde çizilip işaretl
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_6.png?raw=true)
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_9.png?raw=true)
-
+* 
+* 
+* 
 Daha sonra harita üzerine çizdirilen rota üzerinde python kodunda gerekli işlemler yapılarak istenilen koordinat noktalarına işaretler ve izler konulur. Kullanıcı bu ikonların yani harita üzerinde belirlenen işaretlerin üzerine gelip tıklayarak bu işaret ile alakalı görsel ve yazılı bilgilere ulaşabilir. Bu sayade oryantiring platformu ile bir bölgenin veya bölgelrein suç oranları, eğitim seviyeleri, belirlenen koordinat yerlerine ait bilgiler veya turizm amaçlı güvenilir önceden belirlenmiş rotaya uygun geziler, yön bulma, yerleşim yerine yakın bulunan alışveriş, yeme-içme, gezme yerlerinin belirlenmesi ve işaretlenmesi, koordinat çizilmesi, görsel ve yazılı bilgilerin oluşturulması gibi bir çok amaç için tasarlanıp kullanılabilir.
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_1.png?raw=true)
