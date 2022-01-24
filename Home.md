@@ -50,6 +50,7 @@ geojson harita uygulaması ile istenilen rota harita üzerinde çizilip işaretl
 * 
 
 Daha sonra harita üzerine çizdirilen rota üzerinde python kodunda gerekli işlemler yapılarak istenilen koordinat noktalarına işaretler ve izler konulur. Kullanıcı bu ikonların yani harita üzerinde belirlenen işaretlerin üzerine gelip tıklayarak bu işaret ile alakalı görsel ve yazılı bilgilere ulaşabilir. Bu sayade oryantiring platformu ile bir bölgenin veya bölgelrein suç oranları, eğitim seviyeleri, belirlenen koordinat yerlerine ait bilgiler veya turizm amaçlı güvenilir önceden belirlenmiş rotaya uygun geziler, yön bulma, yerleşim yerine yakın bulunan alışveriş, yeme-içme, gezme yerlerinin belirlenmesi ve işaretlenmesi, koordinat çizilmesi, görsel ve yazılı bilgilerin oluşturulması gibi bir çok amaç için tasarlanıp kullanılabilir.
+Ayrıca harita üzerinde çizdirilen yolların kalınlıkları ve renkleri, harita üzerine aktarılan ikonların yani işaretçi yerlerin renk ve görselleri python kodunda yapılacak değişikliklerle değiştirilebilmektedir.
 
 * 
 * 
