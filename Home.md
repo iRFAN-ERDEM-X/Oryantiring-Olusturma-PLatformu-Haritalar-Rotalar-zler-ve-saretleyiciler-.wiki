@@ -2,6 +2,10 @@
 
 # Oryantiring Oluşturma PLatformu (Haritalar, Rotalar, İzler ve İşaretleyiciler)
 
+**PYTHON Kurulumu**
+
+
+
 **Folium**
 
 Folium , coğrafi verileri görselleştirmek için kullanılan bir Python kütüphanesidir. Kullanımı kolaydır ve yine de güçlü bir kütüphanedir. Folium, etkileşimli haritaları çizmek için önde gelen bir açık kaynaklı JavaScript kitaplığı olan Leaflet.js için bir Python sarmalayıcıdır .
@@ -15,6 +19,7 @@ Folium, Google Colab ve Kaggle çekirdeklerinde yüklü olarak gelir. Ancak, sis
 
 * pip install folium
 
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_10.png?raw=true)
 
 
 **GeoJSON**
