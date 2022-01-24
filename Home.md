@@ -47,6 +47,8 @@ Daha sonra harita üzerine çizdirilen rota üzerinde python kodunda gerekli iş
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_2.png?raw=true)
 
+Gerçekleştirilen uygulama ile belirlenen iki koordinat noktası arasında python da yazılan kodlar ile kuş uçuşu rota çizimi yapılmakta ve bu iki rota arasındaki mesafe hesaplanmaktadır.
+
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_3.png?raw=true)
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_4.png?raw=true)
