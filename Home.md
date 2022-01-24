@@ -24,7 +24,7 @@ Folium, Google Colab ve Kaggle çekirdeklerinde yüklü olarak gelir. Ancak, sis
 
 * pip install folium
 
-
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_12.png?raw=true)
 
 
 **GeoJSON**
