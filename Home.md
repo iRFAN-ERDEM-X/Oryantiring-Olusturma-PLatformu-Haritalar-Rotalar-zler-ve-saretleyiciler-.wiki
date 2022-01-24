@@ -17,6 +17,9 @@ Folium , coğrafi verileri görselleştirmek için kullanılan bir Python kütü
 
 ![](https://cdn.analyticsvidhya.com/wp-content/uploads/2020/04/ft1.jpg)
 
+* 
+*  
+
 Leaflet.js'nin gücüne ve Python'un sadeliğine sahiptir, bu da onu haritaları çizmek için mükemmel bir araç yapar. Folium, basitlik, performans ve kullanılabilirlik göz önünde bulundurularak tasarlanmıştır. Verimli çalışır, birçok eklentiyle genişletilebilir, güzel ve kullanımı kolay bir API'ye sahiptir.
 
 Makinemize Folium Kurulumu
@@ -35,23 +38,45 @@ Vektörleri web haritalarında görüntülemek için yaygın olarak kullanılan 
 
 geojson harita uygulaması ile istenilen rota harita üzerinde çizilip işaretlenerek otomatik koordinatlar belirlenir. Daha sonra oluşturulan koordinatlar istenilen formatta kaydedilir. Uygulamada kaydedilen format json olarak belirlenmiştir.
 
+* 
+* 
+
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_6.png?raw=true)
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_9.png?raw=true)
+
+
 * 
 * 
-* 
+
 Daha sonra harita üzerine çizdirilen rota üzerinde python kodunda gerekli işlemler yapılarak istenilen koordinat noktalarına işaretler ve izler konulur. Kullanıcı bu ikonların yani harita üzerinde belirlenen işaretlerin üzerine gelip tıklayarak bu işaret ile alakalı görsel ve yazılı bilgilere ulaşabilir. Bu sayade oryantiring platformu ile bir bölgenin veya bölgelrein suç oranları, eğitim seviyeleri, belirlenen koordinat yerlerine ait bilgiler veya turizm amaçlı güvenilir önceden belirlenmiş rotaya uygun geziler, yön bulma, yerleşim yerine yakın bulunan alışveriş, yeme-içme, gezme yerlerinin belirlenmesi ve işaretlenmesi, koordinat çizilmesi, görsel ve yazılı bilgilerin oluşturulması gibi bir çok amaç için tasarlanıp kullanılabilir.
+
+* 
+* 
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_1.png?raw=true)
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_2.png?raw=true)
 
+* 
+* 
+
 Gerçekleştirilen uygulama ile belirlenen iki koordinat noktası arasında python da yazılan kodlar ile kuş uçuşu rota çizimi yapılmakta ve bu iki rota arasındaki mesafe hesaplanmaktadır.
+
+* 
+* 
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_3.png?raw=true)
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_4.png?raw=true)
+
+* 
+* 
+
+Ayrıca tasarlanan uygulama Harita Genel Müdürlüğü Atlas Harita platformuna aktarılabilmektedir.
+
+* 
+* 
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_5.png?raw=true)
 
