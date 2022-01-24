@@ -73,6 +73,8 @@ Gerçekleştirilen uygulama ile belirlenen iki koordinat noktası arasında pyth
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_13.png?raw=true)
 
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_14.png?raw=true)
+
 * 
 * 
 
