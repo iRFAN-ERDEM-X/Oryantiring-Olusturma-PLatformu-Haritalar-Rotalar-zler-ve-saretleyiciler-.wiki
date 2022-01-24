@@ -35,18 +35,13 @@ Vektörleri web haritalarında görüntülemek için yaygın olarak kullanılan 
 
 geojson harita uygulaması ile istenilen rota harita üzerinde çizilip işaretlenerek otomatik koordinatlar belirlenir. Daha sonra oluşturulan koordinatlar istenilen formatta kaydedilir. Uygulamada kaydedilen format json olarak belirlenmiştir.
 
-
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_6.png?raw=true)
-
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_9.png?raw=true)
 
-
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_1.png?raw=true)
-
-
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_2.png?raw=true)
 
-
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_3.png?raw=true)
 
