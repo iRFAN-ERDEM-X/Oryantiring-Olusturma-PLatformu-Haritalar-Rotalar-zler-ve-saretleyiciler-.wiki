@@ -59,20 +59,22 @@ Ayrıca harita üzerinde çizdirilen yolların kalınlıkları ve renkleri, hari
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_2.png?raw=true)
 
-# Bir koordinat sisteminde mesafe
-## 2B koordinat düzleminde mesafe:
+# **Bir Koordinat Sisteminde Mesafe**
+## **2B Koordinat Düzleminde Mesafe:**
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_15.png?raw=true)
 
-## 3B koordinat uzayındaki mesafe:
+## **3B Koordinat Uzayındaki Mesafe:**
 
-## Dünya yüzeyindeki iki nokta arasındaki mesafe
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_16.png?raw=true)
+
+## **Dünya Yüzeyindeki İki Nokta Arasındaki Mesafe**
 
 Dünya yüzeyindeki iki nokta arasındaki mesafeyi bulmanın birkaç yolu vardır. Aşağıdakiler iki yaygın formüldür.
 
-### Haversine formülü:
+### **Haversine Formülü:**
 
-### Lambert'in formülü:
+### **Lambert'in Formülü:**
 
 * 
 * 
