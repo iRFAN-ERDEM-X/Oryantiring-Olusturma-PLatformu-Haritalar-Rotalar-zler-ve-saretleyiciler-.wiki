@@ -59,6 +59,19 @@ Ayrıca harita üzerinde çizdirilen yolların kalınlıkları ve renkleri, hari
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_2.png?raw=true)
 
+# Bir koordinat sisteminde mesafe
+## 2B koordinat düzleminde mesafe:
+
+## 3B koordinat uzayındaki mesafe:
+
+## Dünya yüzeyindeki iki nokta arasındaki mesafe
+
+Dünya yüzeyindeki iki nokta arasındaki mesafeyi bulmanın birkaç yolu vardır. Aşağıdakiler iki yaygın formüldür.
+
+### Haversine formülü:
+
+### Lambert'in formülü:
+
 * 
 * 
 
