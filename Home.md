@@ -78,6 +78,8 @@ Dünya yüzeyindeki iki nokta arasındaki mesafeyi bulmanın birkaç yolu vardı
 
 ### **Lambert'in Formülü:**
 
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_18.png?raw=true)
+
 * 
 * 
 
