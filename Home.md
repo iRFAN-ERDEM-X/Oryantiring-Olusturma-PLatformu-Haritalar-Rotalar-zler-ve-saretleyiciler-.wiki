@@ -62,6 +62,8 @@ Ayrıca harita üzerinde çizdirilen yolların kalınlıkları ve renkleri, hari
 # Bir koordinat sisteminde mesafe
 ## 2B koordinat düzleminde mesafe:
 
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_15.png?raw=true)
+
 ## 3B koordinat uzayındaki mesafe:
 
 ## Dünya yüzeyindeki iki nokta arasındaki mesafe
