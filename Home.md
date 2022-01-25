@@ -94,6 +94,28 @@ Gerçekleştirilen uygulama ile belirlenen iki koordinat noktası arasında pyth
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_4.png?raw=true)
 
+## Index.html
+
+index.html sayfası, bir ziyaretçi siteyi istediğinde başka bir sayfa belirtilmemişse, bir web sitesinde gösterilen varsayılan sayfa için kullanılan en yaygın addır. Diğer bir deyişle index.html, web sitesinin ana sayfası için kullanılan isimdir.
+
+## Site Mimarisi ve Index.html
+
+Web siteleri, bir web sunucusundaki dizinlerin içinde oluşturulur. Web siteniz için her web sayfasını ayrı bir dosya olarak kaydetmelisiniz. Örneğin, "Hakkımızda" sayfanız about.html olarak kaydedilebilir ve "Bize Ulaşın" sayfanız contact.html olarak kaydedilebilir . Siteniz bu .html belgelerinden oluşacaktır. Bazen biri web sitesini ziyaret ettiğinde, URL için kullandıkları adreste bu belirli dosyalardan birini belirtmeden bunu yaparlar. 
+
+## Tüm Dizinlerinizde index.html Sayfanız Olmalıdır
+
+Web sitenizde bir dizininiz olduğunda, buna karşılık gelen bir index.html sayfasına sahip olmak en iyi uygulamadır. Belirli dizinlerin dizin sayfalarında herhangi bir gerçek sayfa bağlantısıyla içerik görüntülemeyi planlamıyor olsanız bile, dosyanın yerinde olması akıllı bir kullanıcı deneyimi hareketi ve bir güvenlik özelliğidir.
+
+## İndex.html Gibi Varsayılan Bir Dosya Adı Kullanmak Aynı zamanda bir Güvenlik Özelliğidir
+
+Çoğu web sunucusu, birisi varsayılan bir dosya olmadan bir dizine geldiğinde görünen dizin yapısıyla başlar. Bu görünüm, onlara, dizinler ve o klasördeki diğer dosyalar gibi, aksi takdirde gizlenecek olan web sitesi hakkındaki bilgileri gösterir. Bu şeffaflık bir sitenin geliştirilmesi sırasında yardımcı olabilir, ancak bir site yayına girdikten sonra dizin görüntülemeye izin vermek bir güvenlik açığı olabilir.
+
+Bir dizine bir index.html dosyası koymazsanız, varsayılan olarak çoğu web sunucusu o dizindeki tüm dosyaların bir dosya listesini görüntüler. Bu davranış sunucu düzeyinde devre dışı bırakılabilse de, çalışması için sunucu yöneticisini dahil etmeniz gerektiği anlamına gelir.
+
+## .HTML Dosyalarını Kullanmayan Siteler
+
+Bir içerik yönetim sistemi tarafından desteklenen veya PHP veya ASP gibi daha sağlam programlama dilleri kullananlar gibi bazı web siteleri, yapılarında .html sayfaları kullanmayabilir. Bu siteler için, yine de bir varsayılan sayfanın belirtildiğinden emin olmak istersiniz ve bu sitedeki belirli dizinler için, açıklanan nedenlerle bir index.html (veya index.php, index.asp, vb.) sayfasına sahip olmak hala arzu edilir. üstünde.
+
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_13.png?raw=true)
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_14.png?raw=true)
