@@ -2,6 +2,8 @@
 
 # Oryantiring Oluşturma PLatformu (Haritalar, Rotalar, İzler ve İşaretleyiciler)
 
+![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/546456546.jpg?raw=true)
+
 **PYTHON Kurulumu**
 
 ![](https://github.com/iRFAN-ERDEM-X/Oryantiring-Olusturma-PLatformu-Haritalar-Rotalar-zler-ve-saretleyiciler-/blob/main/Screenshot/Screenshot_11.png?raw=true)
